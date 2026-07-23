@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Showroom | Miguel De Jesus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="showroom-page">
+  <div class="grid-background"></div>
+
+  <nav class="top-nav" aria-label="Showroom navigation">
+    <a href="#showroom-hub">Showroom Hub</a>
+    <a href="#slotmachine-showroom">Anubis</a>
+    <a href="#codequest-showroom">CodeQuest</a>
+    <a class="nav-cta" href="index.html#home">Back to portfolio</a>
+  </nav>
+
+  <div class="container">
+    <header class="showroom-hero" id="showroom-hub">
+      <div class="showroom-hero-shell">
+        <div class="showroom-hero-copy">
+          <span class="section-tagline">SHOWROOM</span>
+          <h1>Works Connection Hub</h1>
+          <p>
+            This is the shared landing space for the featured portfolio pieces. Each button on the main works section now connects here, and the two showcased cases jump directly to their own video walkthroughs.
+          </p>
+          <div class="showroom-chip-row">
+            <span class="showroom-chip">Video-linked case studies</span>
+            <span class="showroom-chip">QA workflow</span>
+            <span class="showroom-chip">Gameplay verification</span>
+            <span class="showroom-chip">UX audit notes</span>
+          </div>
+        </div>
+
+        <div class="showroom-metrics" aria-label="Showroom summary">
+          <div class="showroom-metric">
+            <span class="showroom-metric-label">FEATURED WORKS</span>
+            <div class="showroom-metric-value">2 connected showrooms</div>
+          </div>
+          <div class="showroom-metric">
+            <span class="showroom-metric-label">SOURCE MEDIA</span>
+            <div class="showroom-metric-value">SlotMachine + CodeQuest</div>
+          </div>
+          <div class="showroom-metric">
+            <span class="showroom-metric-label">PRIMARY FOCUS</span>
+            <div class="showroom-metric-value">QA, gameplay, UX</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="showroom-hub">
+      <div class="showroom-hub-grid">
+        <div class="showroom-hub-copy">
+          <span class="section-tagline">OPEN A SHOWROOM</span>
+          <h2>Jump straight to the featured video walkthroughs.</h2>
+          <p class="showroom-hero-note">
+            The Anubis piece uses the SlotMachine video, while the CodeQuest piece uses the CodeQuest showroom clip. Other portfolio buttons also route back here so everything stays connected in one place.
+          </p>
+          <div class="showroom-hub-links">
+            <a class="showroom-link" href="#slotmachine-showroom">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              Anubis showroom
+            </a>
+            <a class="showroom-link" href="#codequest-showroom">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              CodeQuest showroom
+            </a>
+          </div>
+        </div>
+
+        <div class="showroom-copy-stack">
+          <div class="showroom-panel">
+            <h3>What is connected here</h3>
+            <p>
+              Button clicks on the main portfolio now land on this page, so the showcase feels like a real destination instead of a dead end.
+            </p>
+          </div>
+          <div class="showroom-panel">
+            <h3>Current coverage</h3>
+            <ul class="showroom-panel-list">
+              <li>Anubis Slot Breakdown -> SlotMachine-Showroom</li>
+              <li>CodeQuest game -> CodeQuest-Showroom</li>
+              <li>Other cards route to the hub until more footage is added</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showroom-section" id="slotmachine-showroom">
+      <div class="showroom-section-header">
+        <div>
+          <span class="section-tagline">ANUBIS SLOT BREAKDOWN</span>
+          <h2>SlotMachine-Showroom</h2>
+        </div>
+        <p>
+          The capture that supports the regression breakdown and the slot logic verification notes from the main card.
+        </p>
+      </div>
+
+      <div class="showroom-grid">
+        <div class="showroom-video-shell">
+          <video class="showroom-video" controls preload="metadata">
+            <source src="Videos/SlotMachine-Showroom.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="showroom-copy-stack">
+          <div class="showroom-panel">
+            <h3>What this video shows</h3>
+            <p>
+              Core state transitions, scatter logic behavior, and the UI flow used to verify that the slot machine loop remained stable on lower-spec devices.
+            </p>
+          </div>
+          <div class="showroom-panel">
+            <h3>Connected notes</h3>
+            <ul class="showroom-panel-list">
+              <li>Black box regression coverage</li>
+              <li>Animation and transition checks</li>
+              <li>UI hang prevention on mobile viewports</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showroom-section" id="codequest-showroom">
+      <div class="showroom-section-header">
+        <div>
+          <span class="section-tagline">CODEQUEST GAME</span>
+          <h2>CodeQuest-Showroom</h2>
+        </div>
+        <p>
+          The walkthrough behind the UX audit and balance observations for the puzzle-command gameplay loop.
+        </p>
+      </div>
+
+      <div class="showroom-grid">
+        <div class="showroom-video-shell">
+          <video class="showroom-video" controls preload="metadata">
+            <source src="Videos/CodeQuest%20Showroom.mov" type="video/quicktime">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="showroom-copy-stack">
+          <div class="showroom-panel">
+            <h3>What this video shows</h3>
+            <p>
+              Player progression review, command-flow friction, and the handoff points where the interface could block retention or cause confusion.
+            </p>
+          </div>
+          <div class="showroom-panel">
+            <h3>Connected notes</h3>
+            <ul class="showroom-panel-list">
+              <li>UX audit for player progression</li>
+              <li>Command pattern evaluation</li>
+              <li>Balance observations for retention tuning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
