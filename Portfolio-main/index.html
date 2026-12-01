@@ -4,100 +4,109 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Miguel De Jesus | Aspiring Game Tester / Quality Assurance</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Bungee&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- Dark Grid Background Overlay Pattern -->
   <div class="grid-background"></div>
   <nav class="top-nav" aria-label="Primary navigation">
-    <a href="#home">Home</a>
-    <a href="#games">Games</a>
-    <a href="showroom.html#showroom-hub">Showroom</a>
-    <a href="#other-works">Other Works</a>
-    <a href="#stack">Stack</a>
-    <a href="#contact">Contact</a>
-    <a class="nav-cta" href="#contact">Get in touch</a>
+    <div class="nav-group">
+      <a href="#home">Home</a>
+      <a href="#games">Games</a>
+      <a href="showroom.html#showroom-hub">Showroom</a>
+    </div>
+    <a class="brand" href="#home" aria-label="Miguel De Jesus, home">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 22 20H2z" fill="currentColor"></path><path d="M12 11l4 7H8z" fill="#ffffff"></path></svg>
+      MDJ
+    </a>
+    <div class="nav-group">
+      <a href="#other-works">Other Works</a>
+      <a href="#stack">Stack</a>
+      <a class="nav-cta" href="#contact">
+        Contact
+        <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+      </a>
+    </div>
   </nav>
 
   <div class="container">
-    <!-- Hero Block Split Layout from image_f6edbc.png -->
     <header class="hero-block" id="home">
-      <div class="hero-left">
-        <div class="status-badge">
-          <span class="dot"></span> Open to opportunities
-        </div>
-        <h1>Miguel<br>De Jesus</h1>
-        <div class="hero-role">Aspiring Game Tester / Quality Assurance</div>
-        <p class="intro-text">
-          I bring a tester's eye for risk, balance, and player-facing friction. I find issues early, reproduce them with precision, document them clearly, and communicate fixes in a way that helps teams ship stable, polished builds players can trust.
-        </p>
-        <div class="btn-group">
-          <a class="btn btn-primary" href="#contact">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"></path><path d="m22 6-10 7L2 6"></path></svg>
-            Get in touch
-          </a>
-          <a class="btn btn-outline" href="#games">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 12h12"></path><path d="m12 6 6 6-6 6"></path></svg>
-            View work
-          </a>
-          <a class="btn btn-outline" href="showroom.html#showroom-hub">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
-            Showroom
-            </a>
-        </div>
-        <div class="mini-pills-row">
-          <span class="mini-pill">Unity</span>
-          <span class="mini-pill">C#</span>
-          <span class="mini-pill">QA Testing</span>
-          <span class="mini-pill">Jira</span>
-          <span class="mini-pill">GitHub</span>
-          <span class="mini-pill">Excel</span>
-        </div>
+      <a class="status-badge" href="#games">
+        <span class="badge-new">Open</span>
+        To game testing &amp; QA roles
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"></path></svg>
+      </a>
+      <h1>Hello, I'm Miguel</h1>
+      <div class="hero-role">Miguel De Jesus &middot; Aspiring Game Tester / Quality Assurance</div>
+      <p class="intro-text">
+        I bring a tester's eye for risk, balance, and player-facing friction. I find issues early, reproduce them with precision, document them clearly, and communicate fixes in a way that helps teams ship stable, polished builds players can trust.
+      </p>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="#contact">
+          Get in touch
+          <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+        </a>
+        <a class="btn btn-outline" href="#games">
+          View work
+          <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+        </a>
+        <a class="btn btn-outline" href="showroom.html#showroom-hub">
+          Showroom
+          <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+        </a>
       </div>
 
-      <!-- Sidebar Metric Blocks from image_f6edbc.png -->
-      <div class="hero-right-metrics">
-        <div class="metric-card">
-          <span class="metric-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 21h8"></path><path d="M12 17v4"></path><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"></path><path d="M5 6H3v3a4 4 0 0 0 4 4"></path><path d="M19 6h2v3a4 4 0 0 1-4 4"></path></svg>
-          </span>
-          <span class="metric-copy">
-            <span class="metric-label">Games Verified</span>
-            <span class="metric-value">6+</span>
-          </span>
-        </div>
-        <div class="metric-card">
-          <span class="metric-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8"></path><path d="M12 16v4"></path></svg>
-          </span>
-          <span class="metric-copy">
-            <span class="metric-label">Testing Environments</span>
-            <span class="metric-value">PC / Mobile</span>
-          </span>
-        </div>
-        <div class="metric-card">
-          <span class="metric-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18"></path><path d="M5 8h14"></path><path d="M7 8 4 16h6L7 8z"></path><path d="M17 8 14 16h6l-3-8z"></path></svg>
-          </span>
-          <span class="metric-copy">
-            <span class="metric-label">Core Specialization</span>
-            <span class="metric-value">Mechanics &amp; Balancing</span>
-          </span>
-        </div>
-        <div class="metric-card">
-          <span class="metric-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4z"></path><path d="M3.3 7 12 12l8.7-5"></path><path d="M12 22V12"></path></svg>
-          </span>
-          <span class="metric-copy">
-            <span class="metric-label">Target Build Types</span>
-            <span class="metric-value">2D / 3D / WebGL</span>
-          </span>
-        </div>
+      <!-- Hero art frame: swap the controller <g> for a transparent cut-out photo if you have one -->
+      <div class="hero-frame">
+        <svg class="hero-art" viewBox="0 0 800 460" role="img" aria-label="Game controller on a jagged violet and yellow badge">
+          <g class="neon-lines" fill="none" stroke-linecap="round" stroke-width="5">
+            <path d="M60 150 200 230M110 85 215 205M40 262h150M85 335l115-50"></path>
+            <path d="M655 125 600 215M705 170l-85 72M725 255l-85 18"></path>
+          </g>
+          <polygon class="shape-outline" points="250,110 330,55 445,35 475,92 565,66 548,168 615,230 562,300 605,400 470,460 300,460 215,400 248,318 195,240 258,178"></polygon>
+          <polygon class="shape-fill" points="272,126 336,78 432,60 461,114 541,95 527,182 586,232 540,298 576,395 465,460 312,460 240,393 268,318 224,240 280,192"></polygon>
+          <g class="controller">
+            <path d="M300 232q0-42 42-42h116q42 0 42 42l26 92q9 36-24 42-27 4-47-25l-15-21h-100l-15 21q-20 29-47 25-33-6-24-42z"></path>
+            <path class="ctrl-dark" d="M338 250h18v-18h16v18h18v16h-18v18h-16v-18h-18z"></path>
+            <circle class="ctrl-accent" cx="460" cy="238" r="10"></circle>
+            <circle class="ctrl-dark" cx="482" cy="260" r="10"></circle>
+            <circle class="ctrl-dark" cx="438" cy="260" r="10"></circle>
+            <circle class="ctrl-accent" cx="460" cy="282" r="10"></circle>
+          </g>
+        </svg>
+      </div>
+
+      <div class="mini-pills-row">
+        <span class="mini-pill">Unity</span>
+        <span class="mini-pill">C#</span>
+        <span class="mini-pill">QA Testing</span>
+        <span class="mini-pill">Jira</span>
+        <span class="mini-pill">GitHub</span>
+        <span class="mini-pill">Excel</span>
       </div>
     </header>
 
-    <!-- Works Carousel Slider Area -->
+    <section class="stats-row" aria-label="At a glance">
+      <div class="stat">
+        <span class="stat-value">6+</span>
+        <span class="stat-label">Games verified across slot, puzzle, and arcade builds.</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">PC / Mobile</span>
+        <span class="stat-label">Testing environments, including lower-spec mobile viewports.</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">Mechanics &amp; Balance</span>
+        <span class="stat-label">Core specialization: progression curves and payout logic.</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">2D / 3D / WebGL</span>
+        <span class="stat-label">Target build types I test against.</span>
+      </div>
+    </section>
+
+    <!-- Works: bento grid, wide cards zig-zag -->
     <section class="works-section" id="games">
       <div class="section-header">
         <div>
@@ -106,20 +115,12 @@
         </div>
       </div>
 
-      <div class="works-carousel-shell">
-        <button class="ctrl-btn prev-btn carousel-float prev-float" aria-label="Previous">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-        </button>
-        <button class="ctrl-btn next-btn carousel-float next-float" aria-label="Next">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </button>
-        <div class="works-carousel-wrapper">
-        <div class="works-carousel">
+      <div class="works-bento">
 
           <!-- Case Study 1 -->
-          <div class="project-card">
-            <div class="card-image-window bg-gradient-1">
-              <span class="img-title-fallback">Anubis Slot Loop</span>
+          <div class="project-card project-card-wide">
+            <div class="card-image-window">
+              <img class="card-media" src="images/anubis-title.webp" alt="Mystic Tombs slot machine title screen with the Anubis character" width="708" height="398" loading="lazy">
               <a href="showroom.html#slotmachine-showroom" class="action-card-btn">Review Logs</a>
             </div>
             <div class="card-body">
@@ -138,8 +139,8 @@
 
           <!-- Case Study 2 -->
           <div class="project-card">
-            <div class="card-image-window bg-gradient-2">
-              <span class="img-title-fallback">RTP Simulation</span>
+            <div class="card-image-window">
+              <img class="card-media" src="images/anubis-paytable.webp" alt="Slot reels with paytable, credits and spins-left counters during a test run" width="708" height="398" loading="lazy">
               <a href="showroom.html#showroom-hub" class="action-card-btn">View Spreadsheet</a>
             </div>
             <div class="card-body">
@@ -158,8 +159,8 @@
 
           <!-- Case Study 3 -->
           <div class="project-card">
-            <div class="card-image-window bg-gradient-3">
-              <span class="img-title-fallback">CodeQuest Balancer</span>
+            <div class="card-image-window">
+              <img class="card-media" src="images/codequest-yuni.webp" alt="CodeQuest cyberpunk street scene with the guide character Yuni explaining the combat field" width="960" height="540" loading="lazy">
               <a href="showroom.html#codequest-showroom" class="action-card-btn">Read Report</a>
             </div>
             <div class="card-body">
@@ -177,10 +178,9 @@
           </div>
 
           <!-- Case Study 4 -->
-          <div class="project-card reviewed-card">
-            <div class="card-image-window bg-gradient-reviewed">
+          <div class="project-card project-card-wide reviewed-card">
+            <div class="card-image-window">
               <span class="reviewed-badge">Excel Report</span>
-              <span class="img-title-fallback reviewed-card-label">Reviewed Games</span>
             </div>
             <div class="card-body">
               <div class="card-meta">
@@ -201,9 +201,93 @@
             </div>
           </div>
 
+          <!-- QA Case Study A -->
+          <div class="project-card project-card-wide">
+            <div class="card-image-window">
+              <span class="img-title-fallback">GTA VI Launch</span>
+              <a href="showroom.html#gtavi-case" class="action-card-btn">Read Case Study</a>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">Launch Stability Review</span>
+                <h3>GTA VI — Launch Week Triage</h3>
+                <span class="qa-disclaimer">Independent QA analysis of publicly reported issues</span>
+              </div>
+              <p>Triaged launch-week reports from the Nov 2026 release: repeat crash-to-dashboard on Xbox Series X, water-shader corruption on build 1.002.001, and mission-critical fall-through-world bugs. Rated each by severity and outlined the soak and regression coverage that would catch them pre-launch.</p>
+              <div class="card-tech-tags">
+                <span class="tag">Crash Triage</span>
+                <span class="tag">Console QA</span>
+                <span class="tag">Severity Rating</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- QA Case Study B -->
+          <div class="project-card">
+            <div class="card-image-window">
+              <span class="img-title-fallback">Borderlands 4 PC</span>
+              <a href="showroom.html#bl4-case" class="action-card-btn">Read Case Study</a>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">Performance &amp; Regression</span>
+                <h3>Borderlands 4 — Patch Regression Audit</h3>
+                <span class="qa-disclaimer">Independent QA analysis of publicly reported issues</span>
+              </div>
+              <p>Traced PC stutter and crash reports across the launch-month patch cycle, including a stability patch that increased stuttering. Mapped crash clusters (animation, audio, collision) and proposed a performance regression gate and shader pre-compile check.</p>
+              <div class="card-tech-tags">
+                <span class="tag">Performance</span>
+                <span class="tag">Regression</span>
+                <span class="tag">PC Matrix</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- QA Case Study C -->
+          <div class="project-card">
+            <div class="card-image-window">
+              <span class="img-title-fallback">MH Wilds DLC Bug</span>
+              <a href="showroom.html#mhwilds-case" class="action-card-btn">Read Case Study</a>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">Root-Cause Analysis</span>
+                <h3>Monster Hunter Wilds — Entitlement CPU Bug</h3>
+                <span class="qa-disclaimer">Independent QA analysis of publicly reported issues</span>
+              </div>
+              <p>Broke down a community-found bug where a constant DLC ownership check loaded the CPU: hub FPS reportedly rose from 26 to 46 when the check was disabled. Shows why test matrices must include no-DLC, partial and full entitlement accounts.</p>
+              <div class="card-tech-tags">
+                <span class="tag">Root Cause</span>
+                <span class="tag">Profiling</span>
+                <span class="tag">Test Matrix</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- QA Case Study D -->
+          <div class="project-card project-card-wide">
+            <div class="card-image-window">
+              <span class="img-title-fallback">Battlefield 6</span>
+              <a href="showroom.html#bf6-case" class="action-card-btn">Read Case Study</a>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="card-category">Known-Issues Benchmark</span>
+                <h3>Battlefield 6 — Known-Issues Review</h3>
+                <span class="qa-disclaimer">Independent QA analysis of publicly reported issues</span>
+              </div>
+              <p>Reviewed DICE's per-build known-issues lists (1.0.1.0 onward) as a model of transparent live-game QA: categorized entries, workarounds, and version tracking. Used it as the benchmark to grade other AAA launches.</p>
+              <div class="card-tech-tags">
+                <span class="tag">Live Ops</span>
+                <span class="tag">Bug Reporting</span>
+                <span class="tag">Benchmark</span>
+              </div>
+            </div>
+          </div>
+
           <!-- Case Study 5 -->
           <div class="project-card">
-            <div class="card-image-window bg-gradient-5">
+            <div class="card-image-window">
               <span class="img-title-fallback">Office Jumper</span>
               <span class="action-card-btn action-card-btn-disabled" aria-disabled="true">Coming Soon</span>
             </div>
@@ -222,8 +306,8 @@
           </div>
 
           <!-- Case Study 6 -->
-          <div class="project-card">
-            <div class="card-image-window bg-gradient-6">
+          <div class="project-card project-card-wide">
+            <div class="card-image-window">
               <span class="img-title-fallback">Tower Office Stacker</span>
               <span class="action-card-btn action-card-btn-disabled" aria-disabled="true">Coming Soon</span>
             </div>
@@ -241,8 +325,6 @@
             </div>
           </div>
 
-        </div>
-      </div>
       </div>
     </section>
 
@@ -256,7 +338,7 @@
 
       <div class="works-grid">
         <div class="project-card project-card-wide">
-          <div class="card-image-window bg-gradient-6">
+          <div class="card-image-window">
             <span class="img-title-fallback">Verifalia</span>
             <a href="showroom.html#showroom-hub" class="action-card-btn">Open Tool</a>
           </div>
@@ -293,7 +375,7 @@
 
           <div class="tech-item-card">
             <div class="tech-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
             </div>
             <div class="tech-title">Unity</div>
             <div class="tech-subtitle">Game Engine</div>
@@ -301,7 +383,7 @@
 
           <div class="tech-item-card">
             <div class="tech-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.5"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
             </div>
             <div class="tech-title">C#</div>
             <div class="tech-subtitle">Language</div>
@@ -309,7 +391,7 @@
 
           <div class="tech-item-card">
             <div class="tech-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
             </div>
             <div class="tech-title">GitHub</div>
             <div class="tech-subtitle">Version Control</div>
@@ -317,7 +399,7 @@
 
           <div class="tech-item-card">
             <div class="tech-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="1.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
             </div>
             <div class="tech-title">Git</div>
             <div class="tech-subtitle">Source Control</div>
@@ -333,7 +415,7 @@
 
           <div class="tech-item-card">
             <div class="tech-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><polyline points="9 17 9 7 15 17 15 7"></polyline></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><polyline points="9 17 9 7 15 17 15 7"></polyline></svg>
             </div>
             <div class="tech-title">VS Code</div>
             <div class="tech-subtitle">IDE Environment</div>
@@ -341,7 +423,7 @@
 
           <div class="tech-item-card">
             <div class="tech-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
             </div>
             <div class="tech-title">Excel</div>
             <div class="tech-subtitle">Data & Balancing</div>
@@ -349,7 +431,7 @@
 
           <div class="tech-item-card">
             <div class="tech-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.5"><path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3z"></path><path d="M6 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3z"></path></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3z"></path><path d="M6 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3z"></path></svg>
             </div>
             <div class="tech-title">WebGL</div>
             <div class="tech-subtitle">Browser Platforms</div>
@@ -365,7 +447,7 @@
 
           <div class="tech-item-card">
             <div class="tech-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="1.5"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path></svg>
             </div>
             <div class="tech-title">Jira</div>
             <div class="tech-subtitle">Issue Tracking</div>
@@ -373,7 +455,7 @@
 
           <div class="tech-item-card">
             <div class="tech-icon-box">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="1.5"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 3v4M8 11h8M8 15h5"></path></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 3v4M8 11h8M8 15h5"></path></svg>
             </div>
             <div class="tech-title">Test Rail</div>
             <div class="tech-subtitle">Test Management</div>

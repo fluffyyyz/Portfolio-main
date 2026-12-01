@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Showroom | Miguel De Jesus</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Bungee&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="showroom-page">
@@ -14,6 +14,10 @@
     <a href="#showroom-hub">Showroom Hub</a>
     <a href="#slotmachine-showroom">Anubis</a>
     <a href="#codequest-showroom">CodeQuest</a>
+    <a href="#gtavi-case">GTA VI</a>
+    <a href="#bl4-case">BL4</a>
+    <a href="#mhwilds-case">MH Wilds</a>
+    <a href="#bf6-case">BF6</a>
     <a class="nav-cta" href="index.html#home">Back to portfolio</a>
   </nav>
 
@@ -37,7 +41,7 @@
         <div class="showroom-metrics" aria-label="Showroom summary">
           <div class="showroom-metric">
             <span class="showroom-metric-label">FEATURED WORKS</span>
-            <div class="showroom-metric-value">2 connected showrooms</div>
+            <div class="showroom-metric-value">6 connected showrooms</div>
           </div>
           <div class="showroom-metric">
             <span class="showroom-metric-label">SOURCE MEDIA</span>
@@ -68,6 +72,22 @@
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
               CodeQuest showroom
             </a>
+            <a class="showroom-link" href="#gtavi-case">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              GTA VI case
+            </a>
+            <a class="showroom-link" href="#bl4-case">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              BL4 case
+            </a>
+            <a class="showroom-link" href="#mhwilds-case">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              MH Wilds case
+            </a>
+            <a class="showroom-link" href="#bf6-case">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              BF6 case
+            </a>
           </div>
         </div>
 
@@ -83,6 +103,10 @@
             <ul class="showroom-panel-list">
               <li>Anubis Slot Breakdown -> SlotMachine-Showroom</li>
               <li>CodeQuest game -> CodeQuest-Showroom</li>
+              <li>GTA VI -> Launch Week Triage (QA case study)</li>
+              <li>Borderlands 4 -> Patch Regression Audit (QA case study)</li>
+              <li>Monster Hunter Wilds -> Entitlement CPU Bug (QA case study)</li>
+              <li>Battlefield 6 -> Known-Issues Review (QA case study)</li>
               <li>Other cards route to the hub until more footage is added</li>
             </ul>
           </div>
@@ -160,6 +184,334 @@
               <li>UX audit for player progression</li>
               <li>Command pattern evaluation</li>
               <li>Balance observations for retention tuning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showroom-section" id="gtavi-case">
+      <div class="showroom-section-header">
+        <div>
+          <span class="section-tagline">QA CASE STUDY · GTA VI</span>
+          <h2>GTA VI — Launch Week Triage</h2>
+        </div>
+        <p class="qa-disclaimer">Independent QA analysis of publicly reported issues. I did not work on this game; findings are summarized from the linked sources.</p>
+      </div>
+
+      <div class="showroom-grid">
+        <div class="qa-table-wrap">
+          <table class="qa-findings-table">
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Finding</th>
+                <th scope="col">Platform</th>
+                <th scope="col">Severity</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>GTA-01</td>
+                <td>Repeat crash to dashboard every ~5–20 min, incl. prologue restarts</td>
+                <td>Xbox Series X (also PS5 reports)</td>
+                <td><span class="sev sev-critical">Critical</span></td>
+                <td>Late-Nov update aimed to reduce crashes; unconfirmed</td>
+              </tr>
+              <tr>
+                <td>GTA-02</td>
+                <td>Water textures vanish, flicker, colored blocks; worse when aiming near water</td>
+                <td>Xbox, build 1.002.001</td>
+                <td><span class="sev sev-high">High</span></td>
+                <td>Open</td>
+              </tr>
+              <tr>
+                <td>GTA-03</td>
+                <td>Lucia falls through ground during a mission</td>
+                <td>Unspecified</td>
+                <td><span class="sev sev-high">High</span></td>
+                <td>Open</td>
+              </tr>
+              <tr>
+                <td>GTA-04</td>
+                <td>Characters overlap/clip through furniture in police fights; map clipping</td>
+                <td>Unspecified</td>
+                <td><span class="sev sev-medium">Medium</span></td>
+                <td>Open</td>
+              </tr>
+              <tr>
+                <td>GTA-05</td>
+                <td>Pre-launch updates (01.002.000, 01.002.001) shipped without patch notes; no known-issues list</td>
+                <td>All</td>
+                <td><span class="sev sev-low">Process</span></td>
+                <td>Open</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="showroom-copy-stack">
+          <div class="showroom-panel">
+            <h3>QA takeaways</h3>
+            <ul class="showroom-panel-list">
+              <li>60-min+ soak tests per console SKU.</li>
+              <li>Water-shader regression check on every build.</li>
+              <li>Collision checks on scripted mission scenes.</li>
+              <li>Publish a known-issues list (see the BF6 case).</li>
+            </ul>
+            <p class="qa-disclaimer">Note: PSN “services are busy” sign-in errors at launch were platform-side and are out of scope.</p>
+          </div>
+          <div class="showroom-panel">
+            <h3>Sources</h3>
+            <ul class="showroom-panel-list qa-sources">
+              <li><a href="https://windowsforum.com/news/gta-6-crashing-on-xbox-series-x-player-reports-and-troubleshooting-steps.453189/" target="_blank" rel="noopener">Windows Forum</a></li>
+              <li><a href="https://www.pcguide.com/news/gta-6-bugs-draw-comparisons-to-cyberpunk-2077s-messy-launch-but-its-far-from-the-same-thing/" target="_blank" rel="noopener">PC Guide</a></li>
+              <li><a href="https://accountshark.net/blog/gta-6-out-now-launch-day-guide-99-metacritic-psn-errors-bugs-updates-gta-online-status" target="_blank" rel="noopener">AccountShark</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showroom-section" id="bl4-case">
+      <div class="showroom-section-header">
+        <div>
+          <span class="section-tagline">QA CASE STUDY · BORDERLANDS 4</span>
+          <h2>Borderlands 4 — Patch Regression Audit</h2>
+        </div>
+        <p class="qa-disclaimer">Independent QA analysis of publicly reported issues. I did not work on this game; findings are summarized from the linked sources.</p>
+      </div>
+
+      <div class="showroom-grid">
+        <div class="qa-table-wrap">
+          <table class="qa-findings-table">
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Finding</th>
+                <th scope="col">Platform</th>
+                <th scope="col">Severity</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>BL4-01</td>
+                <td>Stutter and low FPS on PC at launch (Sept 11, 2025), even on high-end rigs</td>
+                <td>PC</td>
+                <td><span class="sev sev-high">High</span></td>
+                <td>Improved over patches</td>
+              </tr>
+              <tr>
+                <td>BL4-02</td>
+                <td>Crashes tied to animation states, audio and collision checks</td>
+                <td>PC</td>
+                <td><span class="sev sev-critical">Critical</span></td>
+                <td>Addressed in patch</td>
+              </tr>
+              <tr>
+                <td>BL4-03</td>
+                <td>Sept 13 stability patch shipped with no patch notes</td>
+                <td>PC</td>
+                <td><span class="sev sev-low">Process</span></td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>BL4-04</td>
+                <td>Sept 25 update increased stuttering; dev said it should settle as shaders compile</td>
+                <td>PC</td>
+                <td><span class="sev sev-high">High</span> (regression)</td>
+                <td>Acknowledged</td>
+              </tr>
+              <tr>
+                <td>BL4-05</td>
+                <td>Ongoing PC performance work acknowledged 6 months after launch</td>
+                <td>PC</td>
+                <td><span class="sev sev-medium">Medium</span></td>
+                <td>Ongoing</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="showroom-copy-stack">
+          <div class="showroom-panel">
+            <h3>QA takeaways</h3>
+            <ul class="showroom-panel-list">
+              <li>Performance regression gate (frame-time budget) before each patch.</li>
+              <li>Shader pre-compilation on first launch.</li>
+              <li>Always ship patch notes.</li>
+            </ul>
+          </div>
+          <div class="showroom-panel">
+            <h3>Sources</h3>
+            <ul class="showroom-panel-list qa-sources">
+              <li><a href="https://www.tomshardware.com/video-games/borderlands-4-launch-marred-by-performance-issues" target="_blank" rel="noopener">Tom&#x27;s Hardware</a></li>
+              <li><a href="https://www.notebookcheck.net/Borderlands-4-patch-backfires-as-players-report-an-increase-in-stuttering-after-Gearbox-s-update.1125032.0.html" target="_blank" rel="noopener">Notebookcheck</a></li>
+              <li><a href="https://www.gameshub.com/?p=2805234" target="_blank" rel="noopener">GamesHub</a></li>
+              <li><a href="https://www.gamesradar.com/games/borderlands/6-months-after-borderlands-4-launch-gearbox-admits-we-have-more-to-do-to-fix-ongoing-pc-performance-issues-but-promises-were-in-it-for-the-long-haul/" target="_blank" rel="noopener">GamesRadar+</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showroom-section" id="mhwilds-case">
+      <div class="showroom-section-header">
+        <div>
+          <span class="section-tagline">QA CASE STUDY · MONSTER HUNTER WILDS</span>
+          <h2>Monster Hunter Wilds — Entitlement CPU Bug</h2>
+        </div>
+        <p class="qa-disclaimer">Independent QA analysis of publicly reported issues. I did not work on this game; findings are summarized from the linked sources.</p>
+      </div>
+
+      <div class="showroom-grid">
+        <div class="qa-table-wrap">
+          <table class="qa-findings-table">
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Finding</th>
+                <th scope="col">Platform</th>
+                <th scope="col">Severity</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>MHW-01</td>
+                <td>Background DLC ownership check runs constantly, loading the CPU (26 vs 46 FPS in Windward Plains hub)</td>
+                <td>PC (Steam)</td>
+                <td><span class="sev sev-high">High</span></td>
+                <td>Fixed in Jan 2026 PC patch</td>
+              </tr>
+              <tr>
+                <td>MHW-02</td>
+                <td>Shader compilation caused high CPU load; players had to delete shader cache</td>
+                <td>PC</td>
+                <td><span class="sev sev-high">High</span></td>
+                <td>Fixed (Title Update 2)</td>
+              </tr>
+              <tr>
+                <td>MHW-03</td>
+                <td>Late-game progression blocker could prevent finishing the game</td>
+                <td>All</td>
+                <td><span class="sev sev-critical">Critical</span></td>
+                <td>Fixed</td>
+              </tr>
+              <tr>
+                <td>MHW-04</td>
+                <td>“Resoltuion” typo in config/executable</td>
+                <td>PC</td>
+                <td><span class="sev sev-low">Low</span></td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="showroom-copy-stack">
+          <div class="showroom-panel">
+            <h3>How it was found</h3>
+            <p>A player compared a no-DLC account with a DLC account, saw fewer hiccups with more DLC, then confirmed it by disabling the check with a mod. Classic A/B isolation.</p>
+          </div>
+          <div class="showroom-panel">
+            <h3>QA takeaways</h3>
+            <ul class="showroom-panel-list">
+              <li>Test with fresh accounts and every entitlement state.</li>
+              <li>CPU profiling per config.</li>
+              <li>Mid-range hardware in the matrix, not only high-end.</li>
+            </ul>
+          </div>
+          <div class="showroom-panel">
+            <h3>Sources</h3>
+            <ul class="showroom-panel-list qa-sources">
+              <li><a href="https://www.windowscentral.com/gaming/pc-gaming/monster-hunter-wilds-gives-better-fps-with-more-dlc" target="_blank" rel="noopener">Windows Central</a></li>
+              <li><a href="https://www.videogameschronicle.com/news/monster-hunter-wilds-gets-a-pc-patch-which-capcom-says-will-fix-the-recently-reported-dlc-performance-bug" target="_blank" rel="noopener">VGC</a></li>
+              <li><a href="https://www.techradar.com/gaming/monster-hunter-wilds-title-update-2-finally-fixes-the-awful-performance-issues-that-have-plagued-pc-players-since-day-one" target="_blank" rel="noopener">TechRadar</a></li>
+              <li><a href="https://kotaku.com/monster-hunter-wilds-typo-config-pc-bug-chapter-5-fix-1851767330" target="_blank" rel="noopener">Kotaku</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showroom-section" id="bf6-case">
+      <div class="showroom-section-header">
+        <div>
+          <span class="section-tagline">QA CASE STUDY · BATTLEFIELD 6</span>
+          <h2>Battlefield 6 — Known-Issues Review</h2>
+        </div>
+        <p class="qa-disclaimer">Independent QA analysis of publicly reported issues. I did not work on this game; findings are summarized from the linked sources.</p>
+      </div>
+
+      <div class="showroom-grid">
+        <div class="qa-table-wrap">
+          <table class="qa-findings-table">
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Finding</th>
+                <th scope="col">Platform</th>
+                <th scope="col">Severity</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>BF6-01</td>
+                <td>Accepting a multiplayer invite while in Campaign doesn&#x27;t move you to the lobby</td>
+                <td>All</td>
+                <td><span class="sev sev-medium">Medium</span></td>
+                <td>Known issue 1.0.1.0</td>
+              </tr>
+              <tr>
+                <td>BF6-02</td>
+                <td>Soldiers bounce off vault-height objects if jumping from too far</td>
+                <td>All</td>
+                <td><span class="sev sev-low">Low</span></td>
+                <td>Known issue</td>
+              </tr>
+              <tr>
+                <td>BF6-03</td>
+                <td>Scope lens visually detaches during ADS reload</td>
+                <td>All</td>
+                <td><span class="sev sev-low">Low</span></td>
+                <td>Known issue</td>
+              </tr>
+              <tr>
+                <td>BF6-04</td>
+                <td>Removing the “Battlefield 6 Marker” Steam DLC gives an “account restricted” error</td>
+                <td>PC (Steam)</td>
+                <td><span class="sev sev-high">High</span></td>
+                <td>Known issue 1.1.1.0</td>
+              </tr>
+              <tr>
+                <td>BF6-05</td>
+                <td>Low graphics settings / Performance Mode cause graphical issues</td>
+                <td>All</td>
+                <td><span class="sev sev-medium">Medium</span></td>
+                <td>Workaround: adjust settings</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="showroom-copy-stack">
+          <div class="showroom-panel">
+            <h3>QA takeaways</h3>
+            <ul class="showroom-panel-list">
+              <li>Day-one update shipped 200+ fixes.</li>
+              <li>Per-version known-issues lists with workarounds are the standard other launches should meet.</li>
+            </ul>
+          </div>
+          <div class="showroom-panel">
+            <h3>Sources</h3>
+            <ul class="showroom-panel-list qa-sources">
+              <li><a href="https://forums.ea.com/blog/battlefield-game-info-hub-en/info-battlefield-6---known-issues-1-0-1-0/12728456" target="_blank" rel="noopener">EA Forums — Known Issues 1.0.1.0</a></li>
+              <li><a href="https://forums.ea.com/blog/battlefield-game-info-hub-en/info-battlefield-6-known-issues-1-1-1-0/12845080" target="_blank" rel="noopener">EA Forums — Known Issues 1.1.1.0</a></li>
+              <li><a href="https://mp1st.com/news/battlefield-6-known-issues-even-after-day-one-update" target="_blank" rel="noopener">MP1st</a></li>
             </ul>
           </div>
         </div>
