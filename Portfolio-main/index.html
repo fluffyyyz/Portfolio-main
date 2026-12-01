@@ -13,6 +13,7 @@
   <nav class="top-nav" aria-label="Primary navigation">
     <div class="nav-group">
       <a href="#home">Home</a>
+      <a href="#about">About</a>
       <a href="#games">Games</a>
       <a href="showroom.html#showroom-hub">Showroom</a>
     </div>
@@ -46,6 +47,10 @@
         <a class="btn btn-primary" href="#contact">
           Get in touch
           <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+        </a>
+        <a class="btn btn-outline" href="Miguel_De_Jesus_Game_QA_Portfolio.pdf" download="Miguel_De_Jesus_Game_QA_Portfolio.pdf">
+          Download CV
+          <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 4v12"></path><path d="m6 11 6 6 6-6"></path><path d="M5 20h14"></path></svg></span>
         </a>
         <a class="btn btn-outline" href="#games">
           View work
@@ -103,6 +108,48 @@
       <div class="stat">
         <span class="stat-value">2D / 3D / WebGL</span>
         <span class="stat-label">Target build types I test against.</span>
+      </div>
+    </section>
+
+    <!-- About: personal note + what I hunt for -->
+    <section class="about-section" id="about">
+      <div class="section-header">
+        <div>
+          <span class="section-tagline">ABOUT ME</span>
+          <h2>Why I test games</h2>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-note">
+          <p class="about-lead">I want every game I touch to be immersive: a world players can get lost in and simply enjoy.</p>
+          <p>That is why I test. A great game can lose a player in a single moment: a character clipping through a wall, a menu that freezes, a sound that drifts out of sync, a quest that won't complete. Each of those pulls the player out of the experience.</p>
+          <p>My job is to find those moments before players do, reproduce them reliably, and report them clearly so the team can fix them fast, keeping the game stable, fair, and fun from the first minute to the last.</p>
+          <span class="about-sign">— Miguel De Jesus</span>
+        </div>
+
+        <div class="pillar-grid" aria-label="What I look for">
+          <div class="pillar">
+            <span class="pillar-key">01</span>
+            <h3>Immersion</h3>
+            <p>Clipping, texture pop-in, broken animations, audio desync: anything that breaks the illusion.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-key">02</span>
+            <h3>Stability</h3>
+            <p>Crashes, softlocks, progression blockers, and save corruption that cost players their time.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-key">03</span>
+            <h3>Fairness &amp; Balance</h3>
+            <p>Progression curves, difficulty spikes, payout math, and exploits that make a game feel unfair.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-key">04</span>
+            <h3>Clarity</h3>
+            <p>UI, tutorials, and feedback a player understands without reading a manual.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -328,6 +375,96 @@
       </div>
     </section>
 
+    <!-- Process + sample bug report -->
+    <section class="process-section" id="process">
+      <div class="section-header">
+        <div>
+          <span class="section-tagline">QA PROCESS</span>
+          <h2>How I test a build</h2>
+        </div>
+      </div>
+
+      <ol class="process-steps">
+        <li class="process-step">
+          <span class="step-num">01</span>
+          <h3>Understand</h3>
+          <p>Read the design intent, the test plan, and what changed in the build. Flag the riskiest areas first.</p>
+        </li>
+        <li class="process-step">
+          <span class="step-num">02</span>
+          <h3>Explore &amp; execute</h3>
+          <p>Run test cases for coverage, then exploratory sessions to play the way real players do, edge cases included.</p>
+        </li>
+        <li class="process-step">
+          <span class="step-num">03</span>
+          <h3>Reproduce &amp; isolate</h3>
+          <p>Confirm the repro rate, cut the steps to the minimum, and A/B test settings, devices, or accounts to narrow the cause.</p>
+        </li>
+        <li class="process-step">
+          <span class="step-num">04</span>
+          <h3>Report</h3>
+          <p>Clear title, steps, expected vs. actual, severity and priority, build and platform, and video or screenshot evidence.</p>
+        </li>
+        <li class="process-step">
+          <span class="step-num">05</span>
+          <h3>Verify &amp; regress</h3>
+          <p>Confirm the fix on the new build and re-test nearby systems so the fix doesn't break something else.</p>
+        </li>
+      </ol>
+
+      <div class="testing-types">
+        <span class="testing-types-label">Testing types</span>
+        <div class="card-tech-tags">
+          <span class="tag">Functional</span>
+          <span class="tag">Regression</span>
+          <span class="tag">Exploratory</span>
+          <span class="tag">Playtesting &amp; Balance</span>
+          <span class="tag">UX / UI</span>
+          <span class="tag">Compatibility (PC / Mobile)</span>
+          <span class="tag">Performance</span>
+          <span class="tag">Stress</span>
+        </div>
+      </div>
+
+      <article class="bug-report" aria-label="Sample bug report">
+        <header class="bug-head">
+          <div>
+            <span class="bug-id">SAMPLE · GTA-02</span>
+            <h3>[Xbox Series X] Water surfaces flicker and render as colored blocks when aiming near water</h3>
+          </div>
+          <div class="bug-badges">
+            <span class="sev sev-high">Severity: High</span>
+            <span class="sev sev-low">Priority: P2</span>
+          </div>
+        </header>
+
+        <dl class="bug-fields">
+          <div><dt>Build</dt><dd>1.002.001</dd></div>
+          <div><dt>Platform</dt><dd>Xbox Series X</dd></div>
+          <div><dt>Area</dt><dd>Rendering / Water</dd></div>
+          <div><dt>Repro rate</dt><dd>Intermittent (per player reports)</dd></div>
+        </dl>
+
+        <div class="bug-body">
+          <div>
+            <h4>Steps to reproduce</h4>
+            <ol>
+              <li>Launch the game on Xbox Series X, build 1.002.001.</li>
+              <li>Travel to any area with open water.</li>
+              <li>Aim a weapon toward the water surface.</li>
+            </ol>
+          </div>
+          <div>
+            <h4>Expected</h4>
+            <p>Water renders normally while aiming.</p>
+            <h4>Actual</h4>
+            <p>Water textures vanish or flicker and show colored blocks; the effect gets worse while aiming near water.</p>
+          </div>
+        </div>
+        <p class="qa-disclaimer">Format sample written from a publicly reported issue; see the <a href="showroom.html#gtavi-case">GTA VI case study</a> for sources.</p>
+      </article>
+    </section>
+
     <section class="works-section" id="other-works">
       <div class="section-header">
         <div>
@@ -482,6 +619,10 @@
             <a class="contact-link" href="tel:+639664670323">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.35 1.9.66 2.81a2 2 0 0 1-.45 2.11L8.05 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.31 1.85.53 2.81.66A2 2 0 0 1 22 16.92z"></path></svg>
               Call me
+            </a>
+            <a class="contact-link" href="Miguel_De_Jesus_Game_QA_Portfolio.pdf" download="Miguel_De_Jesus_Game_QA_Portfolio.pdf">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12"></path><path d="m6 11 6 6 6-6"></path><path d="M5 20h14"></path></svg>
+              Download CV (PDF)
             </a>
           </div>
         </div>
