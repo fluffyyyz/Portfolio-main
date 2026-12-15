@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Showroom | Miguel De Jesus</title>
+  <meta name="description" content="Video walkthroughs and QA case studies by Miguel De Jesus, junior game tester.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Crect width=%2724%27 height=%2724%27 rx=%275%27 fill=%27%237c3aed%27/%3E%3Cpath d=%27M12 4 20 19H4z%27 fill=%27white%27/%3E%3C/svg%3E">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Bungee&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -26,12 +28,12 @@
       <div class="showroom-hero-shell">
         <div class="showroom-hero-copy">
           <span class="section-tagline">SHOWROOM</span>
-          <h1>Works Connection Hub</h1>
+          <h1>Showroom</h1>
           <p>
-            This is the shared landing space for the featured portfolio pieces. Each button on the main works section now connects here, and the two showcased cases jump directly to their own video walkthroughs.
+            Video walkthroughs of two games I tested, and four independent QA case studies on released games. Each case study lists findings with severity, status and sources.
           </p>
           <div class="showroom-chip-row">
-            <span class="showroom-chip">Video-linked case studies</span>
+            <span class="showroom-chip">Video walkthroughs</span>
             <span class="showroom-chip">QA workflow</span>
             <span class="showroom-chip">Gameplay verification</span>
             <span class="showroom-chip">UX audit notes</span>
@@ -41,11 +43,11 @@
         <div class="showroom-metrics" aria-label="Showroom summary">
           <div class="showroom-metric">
             <span class="showroom-metric-label">FEATURED WORKS</span>
-            <div class="showroom-metric-value">6 connected showrooms</div>
+            <div class="showroom-metric-value">2 walkthroughs + 4 case studies</div>
           </div>
           <div class="showroom-metric">
-            <span class="showroom-metric-label">SOURCE MEDIA</span>
-            <div class="showroom-metric-value">SlotMachine + CodeQuest</div>
+            <span class="showroom-metric-label">VIDEOS</span>
+            <div class="showroom-metric-value">Anubis slot + CodeQuest</div>
           </div>
           <div class="showroom-metric">
             <span class="showroom-metric-label">PRIMARY FOCUS</span>
@@ -59,9 +61,9 @@
       <div class="showroom-hub-grid">
         <div class="showroom-hub-copy">
           <span class="section-tagline">OPEN A SHOWROOM</span>
-          <h2>Jump straight to the featured video walkthroughs.</h2>
+          <h2>Jump to a walkthrough or case study.</h2>
           <p class="showroom-hero-note">
-            The Anubis piece uses the SlotMachine video, while the CodeQuest piece uses the CodeQuest showroom clip. Other portfolio buttons also route back here so everything stays connected in one place.
+            The two videos show gameplay testing in action. The four case studies are independent analyses of publicly reported issues; I did not work on those games.
           </p>
           <div class="showroom-hub-links">
             <a class="showroom-link" href="#slotmachine-showroom">
@@ -93,21 +95,20 @@
 
         <div class="showroom-copy-stack">
           <div class="showroom-panel">
-            <h3>What is connected here</h3>
+            <h3>How to read this page</h3>
             <p>
-              Button clicks on the main portfolio now land on this page, so the showcase feels like a real destination instead of a dead end.
+              Walkthroughs come first, then the case studies. Each case study table gives an ID, the finding, platform, severity and status, with sources listed beside it.
             </p>
           </div>
           <div class="showroom-panel">
-            <h3>Current coverage</h3>
+            <h3>What is here</h3>
             <ul class="showroom-panel-list">
-              <li>Anubis Slot Breakdown -> SlotMachine-Showroom</li>
-              <li>CodeQuest game -> CodeQuest-Showroom</li>
-              <li>GTA VI -> Launch Week Triage (QA case study)</li>
-              <li>Borderlands 4 -> Patch Regression Audit (QA case study)</li>
-              <li>Monster Hunter Wilds -> Entitlement CPU Bug (QA case study)</li>
-              <li>Battlefield 6 -> Known-Issues Review (QA case study)</li>
-              <li>Other cards route to the hub until more footage is added</li>
+              <li>Anubis Slot Breakdown: video walkthrough</li>
+              <li>CodeQuest: video walkthrough</li>
+              <li>GTA VI: Launch Week Triage (case study)</li>
+              <li>Borderlands 4: Patch Regression Audit (case study)</li>
+              <li>Monster Hunter Wilds: Entitlement CPU Bug (case study)</li>
+              <li>Battlefield 6: Known-Issues Review (case study)</li>
             </ul>
           </div>
         </div>
@@ -118,7 +119,7 @@
       <div class="showroom-section-header">
         <div>
           <span class="section-tagline">ANUBIS SLOT BREAKDOWN</span>
-          <h2>SlotMachine-Showroom</h2>
+          <h2>Anubis Slot: Walkthrough</h2>
         </div>
         <p>
           The capture that supports the regression breakdown and the slot logic verification notes from the main card.
@@ -156,7 +157,7 @@
       <div class="showroom-section-header">
         <div>
           <span class="section-tagline">CODEQUEST GAME</span>
-          <h2>CodeQuest-Showroom</h2>
+          <h2>CodeQuest: Walkthrough</h2>
         </div>
         <p>
           The walkthrough behind the UX audit and balance observations for the puzzle-command gameplay loop.
@@ -166,7 +167,7 @@
       <div class="showroom-grid">
         <div class="showroom-video-shell">
           <video class="showroom-video" controls preload="metadata">
-            <source src="Videos/CodeQuest%20Showroom.mov" type="video/quicktime">
+            <source src="Videos/CodeQuest-Showroom.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
         </div>
@@ -217,14 +218,14 @@
                 <td>Repeat crash to dashboard every ~5–20 min, incl. prologue restarts</td>
                 <td>Xbox Series X (also PS5 reports)</td>
                 <td><span class="sev sev-critical">Critical</span></td>
-                <td>Late-Nov update aimed to reduce crashes; unconfirmed</td>
+                <td>Later Rockstar update reportedly fixed 100+ bugs incl. crashes; unconfirmed</td>
               </tr>
               <tr>
                 <td>GTA-02</td>
                 <td>Water textures vanish, flicker, colored blocks; worse when aiming near water</td>
                 <td>Xbox, build 1.002.001</td>
                 <td><span class="sev sev-high">High</span></td>
-                <td>Open</td>
+                <td>Reportedly addressed in a Nov 30 update; unconfirmed</td>
               </tr>
               <tr>
                 <td>GTA-03</td>
@@ -267,7 +268,9 @@
             <ul class="showroom-panel-list qa-sources">
               <li><a href="https://windowsforum.com/news/gta-6-crashing-on-xbox-series-x-player-reports-and-troubleshooting-steps.453189/" target="_blank" rel="noopener">Windows Forum</a></li>
               <li><a href="https://www.pcguide.com/news/gta-6-bugs-draw-comparisons-to-cyberpunk-2077s-messy-launch-but-its-far-from-the-same-thing/" target="_blank" rel="noopener">PC Guide</a></li>
-              <li><a href="https://accountshark.net/blog/gta-6-out-now-launch-day-guide-99-metacritic-psn-errors-bugs-updates-gta-online-status" target="_blank" rel="noopener">AccountShark</a></li>
+              <li><a href="https://twistedvoxel.com/gta-vi-xbox-series-x-players-report-crashes-graphical-glitches-and-bricked-console/" target="_blank" rel="noopener">Twisted Voxel</a></li>
+              <li><a href="https://www.latintimes.com/gta-6-metacritic-record-launch-bugs-psn-outage-601565" target="_blank" rel="noopener">Latin Times</a></li>
+              <li><a href="https://www.dlcompare.com/gaming-news/gta-6-day-one-patch-two-silent-updates-and-a-psn-outage" target="_blank" rel="noopener">DLCompare</a> (two silent pre-launch updates)</li>
             </ul>
           </div>
         </div>
