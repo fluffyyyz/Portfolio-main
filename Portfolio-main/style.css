@@ -1562,3 +1562,7 @@ body.showroom-page .container {
     padding: 20px;
   }
 }
+
+/* Illustrated covers: show the whole picture instead of cropping it */
+.card-media-fit { object-fit: contain; object-position: center; background: var(--surface); }
+.project-card:hover .card-media-fit { transform: none; }
